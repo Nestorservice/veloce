@@ -13,7 +13,7 @@ go build -o veloce ./cmd/veloce
 ## Install (global)
 
 ```bash
-go install github.com/nestor/veloce/cmd/veloce@latest   # → $GOPATH/bin/veloce
+go install github.com/Nestorservice/veloce/cmd/veloce@latest   # → $GOPATH/bin/veloce
 ```
 
 ## Usage — version courte (le mode normal)
